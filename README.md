@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Antim Yadav</h1>
-<h3 align="center">A passionate backend developer from India</h3>
+<h3 align="center">A passionate Java full Stack developer from India</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=antim8799-prog&label=Profile%20views&color=0e75b6&style=flat" alt="antim8799-prog" /> </p>
 
